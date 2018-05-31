@@ -9,6 +9,8 @@ This wiki is outdated and does not contain every feature (as they’re not docum
 
 Here’s a complete list of all the different actions and their response.
 
+For these examples I’m using these the following values:
+
 | Username | Cadox8 |
 | --- | --- |
 | User Hash | JDJhJDEwJEd4U2xRQUNNTVJnTzFOM282anZYd08wRk1DTC52NFJtYWtDVHZaNHo1SUZvR0hzUVpLTkU2 |
