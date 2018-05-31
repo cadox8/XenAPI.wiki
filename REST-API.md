@@ -1,0 +1,55 @@
+This wiki is outdated and does not contain every feature (as they’re not documented), feel free to open an issue if you have any questions.
+
+## <a name="toc" href="#toc">Table of Contents</a>
+* "Summary of actions"
+* "Error Codes"
+* "User Error Codes"
+* "Additional Parameters"
+* "More information about each action"
+
+Here’s a complete list of all the different actions and their response.
+
+| Username | Cadox8 |
+| --- | --- |
+| User Hash | JDJhJDEwJEd4U2xRQUNNTVJnTzFOM282anZYd08wRk1DTC52NFJtYWtDVHZaNHo1SUZvR0hzUVpLTkU2 |
+| API Key | e65ef8da-ca6a-437c-ab8b-4b2e9e86cd10 |
+
+
+## <a name="actions" href="#actions">Summary of actions</a>
+| Action Name  | Parameters Supported  | Summary  | Version Added |
+|:-:|:-:|:-:|:-:|
+| authenticate  | performance  | Authenticates the user and returns the hash that the user has to use for future requests  | 1.0 |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
